@@ -29,7 +29,7 @@ Rotating:
 - **Lens System**:  A part of experiment is done under the focused light condition with a lens of 100mm focal length. 
 - **Power Meter**: Thorlab Power meter (Model No. S401C) is used to measure the incident power on the sample.(Wavelength range: 190nm to 20000nm). 
 - Setup photo:
-<img src="https://github.com/p3d2/LTCAM/blob/main/images/im1.png">
+<img src="https://raw.githubusercontent.com/p3d2/LTCAM/main/images/im1.jpg">
 
 #### Optical parameters setup for 'Butterfly' and 'Rotating' experiments
 
@@ -38,7 +38,7 @@ Rotating:
 ![[Drawing 2023-03-17 15.47.09.excalidraw|600]]
 #### LTCAM Samples details
 
-[[images/im2.jpg]]
+<img src="https://raw.githubusercontent.com/p3d2/LTCAM/main/images/im2.png">
 
 | Name in the article    | Sample No. | Mandrel Dia (mm) | Original length (cm) | Twisting (rounds) | Twists/cm | Twisting Direction | coiling direction |
 | --- | ---------- | ---------------- | -------------------- | ----------------- | --------- | ------------------ | ----------------- |
@@ -89,7 +89,7 @@ Rotating:
 | 20231003_085716949   | 231003_120144       | 100              | 120         | 12.8                      |
 #### LTCAM Samples details
 
-[[images/im3.jpg]]
+<img src="https://raw.githubusercontent.com/p3d2/LTCAM/main/images/im3.png">
 
 | Name in the article    | Sample No. | Mandrel Dia (mm) | Original length (cm) | Twisting (rounds) | Twists/cm | Twisting Direction | coiling direction |
 | --- | ---------- | ---------------- | -------------------- | ----------------- | --------- | ------------------ | ----------------- |
