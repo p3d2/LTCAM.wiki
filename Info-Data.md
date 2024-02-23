@@ -29,7 +29,7 @@ Rotating:
 - **Lens System**:  A part of experiment is done under the focused light condition with a lens of 100mm focal length. 
 - **Power Meter**: Thorlab Power meter (Model No. S401C) is used to measure the incident power on the sample.(Wavelength range: 190nm to 20000nm). 
 - Setup photo:
-[[[/images/im1.jpg](https://github.com/p3d2/LTCAM/blob/main/images/im1.jpg)]]
+![](../../blob/master/images/im1.jpg)
 
 #### Optical parameters setup for 'Butterfly' and 'Rotating' experiments
 
